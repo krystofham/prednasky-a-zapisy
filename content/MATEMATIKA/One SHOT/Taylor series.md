@@ -26,5 +26,6 @@ $$f(0)+\frac{df}{dx}(0)\frac{x^1}{1!}+\frac{df^2}{d^2x}(0)\frac{x^2}{2!}+\frac{d
 Derivace jsou fajn. Vždy je to $e^x$ a víme, že okolo x = 0 je $e^x= 1$
 $$1+1\frac{x^1}{1!}+1\frac{x^2}{2!}+1\frac{x^3}{3!}...$$
 Z toho $$e = \sum^\infty_{n=0} \frac{1}{n!}$$
+
 # tags
 #taylor_series 
