@@ -27,34 +27,34 @@ informell: Informal language is used when talking to family and friends.
 formell: Formal language is used in formal situations.
 
 
-|Němčina (German)|Angličtina (English)|Poznámka (Note)|
-|---|---|---|
-|**auch**|also||
-|**Beispiel**|example||
-|**Danke schön. / Danke sehr.**|Thank you. / Thank you very much.|_Alternativy pro poděkování_|
-|**Danke.**|Thanks.|_Zkrácená forma „thank you“_|
-|**Mir geht’s gut.**|I’m doing well.||
-|**Es ist 9 Uhr.**|It is 9 o'clock.||
-|**Frau**|Ms/Mrs|_Zde jen singulár, bez článku_|
-|**die Frau, die Frauen**|woman||
-|**besser, am besten**|well; good||
-|**Guten Abend.**|Good evening.||
-|**Guten Morgen.**|Good morning.||
-|**Guten Tag.**|Hello.; Good day.||
-|**Hallo!**|Hello!||
-|**Herr**|Mr|_Zde jen singulár, bez článku_|
-|**Hey!**|Hey!|_Z angličtiny_|
-|**Hi!**|Hi!|_Z angličtiny_|
-|**der Mann, die Männer**|man||
-|**nicht**|not||
-|**nicht so gut**|not so good||
-|**oder**|or||
-|**schöner, am schönsten**|nice; beautiful; pretty||
-|**sehr gut**|very well; very good||
-|**super / großartig**|super; great||
-|**Uhr**|o'clock|_V časových údajích: jen singulár_|
-|**und**|and||
-|**Und dir?**|How about you?|_Neformální_|
-|**Und Ihnen?**|How about you?|_Formální_|
-|**Wie geht’s? / Wie geht’s dir?**|How are you?|_Neformální varianty_|
-|**Wie geht es Ihnen?**|How are you?|_Formální_|
+| Němčina (German)                  | Angličtina (English)              | Poznámka (Note)                    |
+| --------------------------------- | --------------------------------- | ---------------------------------- |
+| **auch**                          | also                              |                                    |
+| **Beispiel**                      | example                           |                                    |
+| **Danke schön. / Danke sehr.**    | Thank you. / Thank you very much. | _Alternativy pro poděkování_       |
+| **Danke.**                        | Thanks.                           | _Zkrácená forma „thank you“_       |
+| **Mir geht’s gut.**               | I’m doing well.                   |                                    |
+| **Es ist 9 Uhr.**                 | It is 9 o'clock.                  |                                    |
+| **Frau**                          | Ms/Mrs                            | _Zde jen singulár, bez článku_     |
+| **die Frau, die Frauen**          | woman                             |                                    |
+| **besser, am besten**             | well; good                        |                                    |
+| **Guten Abend.**                  | Good evening.                     |                                    |
+| **Guten Morgen.**                 | Good morning.                     |                                    |
+| **Guten Tag.**                    | Hello.; Good day.                 |                                    |
+| **Hallo!**                        | Hello!                            |                                    |
+| **Herr**                          | Mr                                | _Zde jen singulár, bez článku_     |
+| **Hey!**                          | Hey!                              | _Z angličtiny_                     |
+| **Hi!**                           | Hi!                               | _Z angličtiny_                     |
+| **der Mann, die Männer**          | man                               |                                    |
+| **nicht**                         | not                               |                                    |
+| **nicht so gut**                  | not so good                       |                                    |
+| **oder**                          | or                                |                                    |
+| **schöner, am schönsten**         | nice; beautiful; pretty           |                                    |
+| **sehr gut**                      | very well; very good              |                                    |
+| **super / großartig**             | super; great                      |                                    |
+| **Uhr**                           | o'clock                           | _V časových údajích: jen singulár_ |
+| **und**                           | and                               |                                    |
+| **Und dir?**                      | How about you?                    | _Neformální_                       |
+| **Und Ihnen?**                    | How about you?                    | _Formální_                         |
+| **Wie geht’s? / Wie geht’s dir?** | How are you?                      | _Neformální varianty_              |
+| **Wie geht es Ihnen?**            | How are you?                      | _Formální_                         |
