@@ -1,0 +1,30 @@
+ip domain name spsei.cz
+crypto key generate rsa
+username kolar password cisco
+ip ssh version 2
+line vty 0 15
+  login local
+  transport input ssh
+  //exec-timeout 6 30
+  //login synchronous
+interface loopback 1
+  ip address IP MASK.255
+interface range f0/5-24, G0/1
+  shutdown
+ip default-gateaway IP 
+
+interface vlan 1
+  ip address IP MASK
+  no shutdown
+
+show ip ssh | show ssh 
+security password min-lenght 10
+login block-for 30 attempts 3 within 60
+line console
+  exec-timeout 5 0
+service password-encryption
+banner motd + +
+no ip domain-lookup
+ipv6 unicast-routing
+ipv6 enable
+
